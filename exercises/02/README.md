@@ -308,7 +308,7 @@ The new database services, including the one for SQLite, offer a common set of
 opportunity to try some of these out, directly, interactively, with the [cds
 REPL].
 
-<!-- TODO: this shouldn't be needed any more - see https://github.tools.sap/cap/cds-dk/pull/3617 -->
+<!-- TODO: this shouldn't be needed any more - see /cap/cds-dk/pull/3617 on GH enterprise -->
 
 Before we continue, we need to add the [@cap-js/cds-test] package, which will
 make it easy for us to have the REPL start CAP servers for us. Add it now as a
